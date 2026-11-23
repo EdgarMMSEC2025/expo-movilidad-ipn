@@ -359,7 +359,7 @@ const Hero = () => {
           <Reveal type="fade-up" delay={100}>
               <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-blue-600 shadow-[0_0_25px_rgba(37,99,235,0.8)] border border-blue-400 text-white text-sm font-bold mb-6 transition-transform hover:scale-105">
               <span className="w-2.5 h-2.5 rounded-full bg-white animate-pulse"></span>
-                  Zacatenco, IPN • 15 de Octubre 2026
+                  Zacatenco, IPN • 24 de Noviembre 2026
                  </div>
           </Reveal>
         
@@ -909,7 +909,7 @@ const CeremoniaPaneles = () => {
           <div className="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0 w-full lg:w-auto">
             <div className="flex items-center justify-center gap-2 text-sm font-semibold text-slate-200 bg-black/30 px-4 py-2.5 rounded-xl border border-white/10">
               <Calendar className="text-[#4ade80]" size={18} />
-              <span>Fecha próximamente</span>
+              <span>24 de Noviembre de 2026</span>
             </div>
             <a
               href="https://www.instagram.com/reel/Df3i94ptYDa/?jplx=dzd2a2w2eDZoOGph"
