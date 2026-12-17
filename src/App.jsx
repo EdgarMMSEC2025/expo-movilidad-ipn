@@ -891,17 +891,17 @@ const CeremoniaPaneles = () => {
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 bg-white/5 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/15 shadow-xl">
           <div className="flex items-start gap-4">
             <div className="p-3 bg-[#16A34A]/20 text-[#4ade80] rounded-xl shrink-0">
-              <Zap size={32} />
+              <Car size={32} />
             </div>
             <div>
               <span className="inline-block px-3 py-1 mb-2 text-xs font-bold uppercase tracking-wider bg-[#16A34A] text-white rounded-full">
-                Próximo Evento
+                Próximo Evento • En Línea
               </span>
               <h3 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Ceremonia de Entrega de Paneles Solares
+                Plática Informativa: Autos Híbridos y Eléctricos
               </h3>
               <p className="mt-2 text-slate-200 max-w-2xl text-sm md:text-base">
-                Prepárate para ser parte de un paso histórico en energía limpia y movilidad sustentable dentro del IPN. Muy pronto anunciaremos los detalles de nuestra ceremonia oficial de entrega.
+                ¿Estás pensando en cambiar tu auto de gasolina por uno nuevo? Dirigido a la comunidad académica de ESIQIE-IPN. Conoce ventajas, comparativas, financiamiento, seguros y ahorros reales.
               </p>
             </div>
           </div>
@@ -909,17 +909,25 @@ const CeremoniaPaneles = () => {
           <div className="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0 w-full lg:w-auto">
             <div className="flex items-center justify-center gap-2 text-sm font-semibold text-slate-200 bg-black/30 px-4 py-2.5 rounded-xl border border-white/10">
               <Calendar className="text-[#4ade80]" size={18} />
-              <span>24 de Noviembre de 2026</span>
+              <span>Jueves 17 de Diciembre • 18:30 hrs</span>
             </div>
-            <a
-              href="https://www.instagram.com/reel/Df3i94ptYDa/?jplx=dzd2a2w2eDZoOGph"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#6A0032] font-bold text-sm hover:bg-slate-100 transition-all shadow-md"
-            >
-              <span>Ver adelanto en Instagram</span>
-              <ArrowRight size={16} />
-            </a>
+            <div className="flex flex-wrap gap-2 w-full lg:w-auto justify-center lg:justify-end">
+              <a
+                href="#register"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#6A0032] font-bold text-sm hover:bg-slate-100 transition-all shadow-md"
+              >
+                <span>Registrarme</span>
+                <ArrowRight size={16} />
+              </a>
+              <a
+                href="https://teams.microsoft.com/meet/2404782088817980?p=BUOv9sif5Dw3zvfwBV"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#5B5FC7] hover:bg-[#464775] text-white font-bold text-sm transition-all shadow-md"
+              >
+                <span>Unirme por Teams</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
