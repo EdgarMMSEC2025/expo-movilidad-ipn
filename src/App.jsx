@@ -303,7 +303,7 @@ const Navbar = () => {
 const CountdownTimer = () => {
   const calculateTimeLeft = () => {
               {/* Fecha objetivo: 28 de agosto de 2026, 10:00 AM */}
-    const difference = +new Date("2026-10-15T09:00:00") - +new Date();
+    const difference = +new Date("2026-12-17T18:30:00") - +new Date();
     let timeLeft = {};
 
     if (difference > 0) {
@@ -704,84 +704,100 @@ const Registration = () => {
     <section id="register" className="py-24 bg-[#F8FAFC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row border border-slate-100">
-          
+
           {/* Columna Izquierda: Formulario de Forms */}
           <div className="w-full lg:w-3/5 p-4 md:p-8 relative min-h-[600px] flex flex-col">
             <Reveal type="fade-right" className="w-full h-full flex-grow flex flex-col">
-              <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 px-4 pt-4">Obtén tu pase y Asegura tu lugar</h2>
-              <div className="flex-grow w-full rounded-xl overflow-hidden">
-                <iframe 
-                  width="100%" 
-                  height="100%" 
-                  src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2fRL-ZeAlEet9qVGbKKFY5_1DTWk4O5HlOXCR7ztX2VUNzJBS09PWEtTR1A1WFJHMURDVDFVQlVCNi4u&embed=true" 
-                  frameBorder="0" 
-                  marginWidth="0" 
-                  marginHeight="0" 
-                  style={{border: "none", minHeight: "550px", maxHeight: "100vh"}} 
-                  allowFullScreen 
-                  title="Formulario de Registro"
+              <div className="px-4 pt-4 mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900">
+                  Registro y Acceso
+                </h2>
+                <a
+                  href="https://forms.cloud.microsoft/r/VGSFrZHVgc"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-sm font-bold text-[#6A0032] hover:underline shrink-0"
+                >
+                  Abrir formulario en nueva pestaña →
+                </a>
+              </div>
+              <div className="flex-grow w-full rounded-xl overflow-hidden border border-slate-200">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src="https://forms.cloud.microsoft/r/VGSFrZHVgc?embed=true"
+                  frameBorder="0"
+                  marginWidth="0"
+                  marginHeight="0"
+                  style={{ border: "none", minHeight: "550px", maxHeight: "100vh" }}
+                  allowFullScreen
+                  title="Formulario de Registro Plática Informativa"
                 ></iframe>
               </div>
             </Reveal>
           </div>
 
-          {/* Columna Derecha: Detalles del Evento y MAPA */}
+          {/* Columna Derecha: Detalles de la Plática y Acceso a Teams */}
           <div className="w-full lg:w-2/5 bg-[#6A0032] text-white p-8 md:p-10 flex flex-col justify-between relative overflow-hidden">
             <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
-            
+
             <div className="relative z-10 flex flex-col h-full">
-              <h3 className="text-3xl font-bold mb-6">Detalles del Evento</h3>
-              
+              <h3 className="text-3xl font-bold mb-6">Detalles de la Reunión</h3>
+
               <div className="space-y-6 flex-grow">
                 <div className="flex items-start gap-4">
-                  <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><Calendar size={24}/></div>
+                  <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><Calendar size={24} /></div>
                   <div>
                     <h4 className="font-bold text-base mb-1">Fecha y Hora</h4>
-                    <p className="text-slate-200 text-sm">15 de octubre, 2026<br/>09:00 hrs a 17:00 hrs</p>
+                    <p className="text-slate-200 text-sm">Jueves 17 de diciembre, 2026<br />18:30 hrs (Hora CDMX)</p>
                   </div>
                 </div>
-                
+
                 <div className="flex items-start gap-4">
-                  <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><Mail size={24}/></div>
+                  <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><Users size={24} /></div>
+                  <div>
+                    <h4 className="font-bold text-base mb-1">Dirigido a</h4>
+                    <p className="text-slate-200 text-sm">Comunidad académica de ESIQIE-IPN</p>
+                  </div>
+                </div>
+
+                {/* Bloque de acceso a Microsoft Teams */}
+                <div className="bg-black/25 border border-white/15 rounded-2xl p-5 space-y-3">
+                  <h4 className="font-bold text-base flex items-center gap-2">
+                    💻 Acceso por Microsoft Teams
+                  </h4>
+                  <div className="text-sm text-slate-200 space-y-1">
+                    <p><span className="font-semibold text-white">ID de reunión:</span> 240 478 208 881 798 0</p>
+                    <p><span className="font-semibold text-white">Código de acceso:</span> 9DZ69DC7</p>
+                  </div>
+                  <a
+                    href="https://teams.microsoft.com/meet/2404782088817980?p=BUOv9sif5Dw3zvfwBV"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-2 w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#5B5FC7] hover:bg-[#464775] text-white font-bold text-sm transition-all shadow-lg"
+                  >
+                    Unirme a la reunión de Teams
+                  </a>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><Mail size={24} /></div>
                   <div>
                     <h4 className="font-bold text-base mb-1">Contacto Organizador</h4>
-                    <p className="text-slate-200 text-sm">emaldonadom@ipn.mx<br/>WhatsApp: 55 3287 3697</p>
-                  </div>
-                </div>
-
-                {/* SECCIÓN DEL MAPA */}
-                <div className="flex flex-col mt-4">
-                  <div className="flex items-start gap-4 mb-3">
-                    <div className="bg-white/10 p-3 rounded-xl shrink-0 backdrop-blur-sm"><MapPin size={24}/></div>
-                    <div>
-                      <h4 className="font-bold text-base mb-1">Sede Oficial</h4>
-                      <p className="text-slate-200 text-sm">Edificio 7 y Laboratorios Pesados de Metalurgia de la ESIQIE.</p>
-                    </div>
-                  </div>
-                  
-                  {/* Aquí está incrustado tu iframe del mapa */}
-                  <div className="rounded-xl overflow-hidden shadow-md border border-white/20 h-[180px] w-full">
-                    <iframe 
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d674.5788862086886!2d-99.13394006742527!3d19.498999788872986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f9b994eae17f%3A0x45abd89d5c21720!2sLaboratorio%20de%20metal%C3%BArgica%20ESIQIE!5e1!3m2!1ses!2smx!4v1791175548302!5m2!1ses!2smx" 
-                      width="100%" 
-                      height="100%" 
-                      style={{border:0}} 
-                      allowFullScreen="" 
-                      loading="lazy" 
-                      referrerPolicy="strict-origin-when-cross-origin"
-                      title="Mapa Sede ESIQIE"
-                    ></iframe>
+                    <p className="text-slate-200 text-sm">emaldonadom@ipn.mx<br />WhatsApp: 55 3287 3697</p>
                   </div>
                 </div>
               </div>
-              
-            {/* Botón de Acceso Seguro al final */}
+
               <div className="relative z-10 mt-6 bg-[#8B0042] rounded-2xl p-4 shadow-inner">
-                <h4 className="font-bold mb-2 flex items-center gap-2 text-sm"><ShieldCheck size={20} className="text-[#16A34A]"/> Acceso Seguro</h4>
-                <p className="text-xs text-slate-200 leading-relaxed">Contamos con estrictos protocolos de protección civil, servicios médicos y seguridad.</p>
+                <h4 className="font-bold mb-1 flex items-center gap-2 text-sm">
+                  <ShieldCheck size={20} className="text-[#16A34A]" /> Registro Previo
+                </h4>
+                <p className="text-xs text-slate-200 leading-relaxed">
+                  Completa el formulario para confirmar tu asistencia y recibir información de seguimiento del proyecto.
+                </p>
               </div>
             </div>
-
           </div>
 
         </div>
