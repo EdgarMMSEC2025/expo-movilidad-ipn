@@ -620,24 +620,78 @@ const Fleet = () => {
 };
 
 const Program = () => {
+  const temas = [
+    "Ventajas de cada tecnología (Híbridos, Híbridos Conectables y Eléctricos)",
+    "Comparativa de marcas y modelos disponibles",
+    "Métodos de compra y financiamiento",
+    "Seguros para autos electrificados",
+    "Resultados reales de ahorro de un auto híbrido conectable",
+  ];
+
   return (
     <section id="program" className="py-24 bg-[#0F172A] text-white overflow-hidden">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <SectionHeading 
-          title="Programa Oficial" 
-          subtitle="Acompáñanos en nuestras futuras exhibiciones tecnológicas y conferencias."
-          centered={true}
-        />
-        
-        <div className="mt-16 bg-slate-800/50 backdrop-blur-md border border-slate-700 rounded-[2rem] p-10 md:p-16 shadow-2xl">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
           <Reveal type="fade-up">
-            <div className="w-20 h-20 bg-slate-700/50 rounded-full flex items-center justify-center mx-auto mb-6">
-              <Calendar size={40} className="text-[#16A34A]" />
-            </div>
-            <h3 className="text-3xl font-extrabold text-white mb-4">Próximos Eventos</h3>
-            <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed">
-              La agenda de la siguiente edición se encuentra en desarrollo. Mantente atento a nuestros canales oficiales donde pronto anunciaremos las fechas, conferencias y dinámicas.
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#16A34A]/20 text-[#4ade80] text-xs font-bold uppercase tracking-widest mb-3">
+              Comunidad Académica ESIQIE-IPN
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 tracking-tight">
+              Plática Informativa
+            </h2>
+            <p className="text-lg text-slate-300 max-w-2xl mx-auto">
+              ¿Estás pensando en cambiar tu auto de gasolina por uno nuevo? Te interesa esta reunión sobre Autos Híbridos, Híbridos Conectables y Eléctricos.
             </p>
+            <div className="h-1.5 w-20 bg-[#16A34A] rounded-full mt-6 mx-auto"></div>
+          </Reveal>
+        </div>
+
+        <div className="bg-slate-800/60 backdrop-blur-md border border-slate-700 rounded-[2rem] p-8 md:p-12 shadow-2xl">
+          <Reveal type="fade-up">
+            <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-700">
+              <div className="flex items-center gap-3">
+                <div className="p-3 bg-[#16A34A]/20 rounded-xl text-[#4ade80]">
+                  <Calendar size={28} />
+                </div>
+                <div>
+                  <p className="text-xs uppercase tracking-wider text-slate-400 font-bold">Fecha y Hora</p>
+                  <p className="text-lg font-extrabold text-white">Jueves 17 de diciembre • 18:30 hrs</p>
+                </div>
+              </div>
+              <span className="px-4 py-2 rounded-xl bg-[#5B5FC7]/20 border border-[#5B5FC7]/50 text-[#a5a8ff] text-sm font-bold">
+                Modalidad en línea • Microsoft Teams
+              </span>
+            </div>
+
+            <h3 className="text-xl font-bold text-white mb-6">Temas a tratar:</h3>
+            <ul className="space-y-4 mb-10">
+              {temas.map((tema, index) => (
+                <li key={index} className="flex items-start gap-3 bg-slate-900/50 p-4 rounded-xl border border-slate-700/60">
+                  <span className="w-6 h-6 rounded-full bg-[#16A34A] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                    {index + 1}
+                  </span>
+                  <span className="text-slate-200 text-base">{tema}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a
+                href="#register"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#16A34A] hover:bg-[#15803d] text-white font-bold transition-all shadow-lg"
+              >
+                <span>Ir al Registro</span>
+                <ArrowRight size={18} />
+              </a>
+              <a
+                href="https://teams.microsoft.com/meet/2404782088817980?p=BUOv9sif5Dw3zvfwBV"
+                target="_blank"
+                rel="noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#5B5FC7] hover:bg-[#464775] text-white font-bold transition-all shadow-lg"
+              >
+                <span>Entrar a Microsoft Teams</span>
+              </a>
+            </div>
           </Reveal>
         </div>
       </div>
